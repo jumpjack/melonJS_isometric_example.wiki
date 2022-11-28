@@ -8,8 +8,8 @@
 To do:
 - convert map from Oric to Tiled  **DONE**
 - load map into generic isometric game  **ONLY ONE LEVEL WORKS, add other levels**
-- collisions
-- occlusions
+- collisions **DONE**
+- occlusions **I'm stuck; [swithicing](https://github.com/jumpjack/WrightIsometricTest) to "[Wright!](https://github.com/kesiev/Wright)" engine for testing**
 - player sprite
 - objects
 - achievements
